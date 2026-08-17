@@ -2,8 +2,8 @@
 const versions = {
     city: {
         title: "Family Cargo Urban",
-        desc: "Diseño ágil y ligero. Configuración ideal para tráfico urbano y cargas ligeras.",
-        image: "assets/1000005482.webp",
+        desc: "Diseño ágil y ligero. Configuración ideal para tráfico urbano y recados diarios.",
+        image: "1000005482.webp",
         weight: "28 kg",
         range: "40 km",
         load: "120 kg",
@@ -12,7 +12,7 @@ const versions = {
     family: {
         title: "Family Cargo Pro",
         desc: "Equipada con caja frontal para 2 niños, cinturones de seguridad y doble suspensión.",
-        image: "assets/1000005609.webp",
+        image: "1000005609.webp",
         weight: "32 kg",
         range: "60 km",
         load: "150 kg",
@@ -21,7 +21,7 @@ const versions = {
     heavy: {
         title: "Family Cargo Max",
         desc: "Motor de alto torque, batería ampliada y capacidad para llevar pasajero adulto + carga.",
-        image: "assets/1000005481.webp",
+        image: "1000005481.webp",
         weight: "35 kg",
         range: "80 km",
         load: "180 kg",
