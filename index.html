@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cargo Family Triciclo — Movilidad Familiar Sostenible</title>
+  <meta name="description" content="Cargo Family Triciclo: la solución perfecta para transportar a tu familia y mercancías de forma segura, ecológica y divertida. Descubre nuestros modelos." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* fade-in animation controlled by JS */
+    .fade-in            { opacity: 0; transform: translateY(24px); transition: opacity .5s ease, transform .5s ease; }
+    .fade-in.visible    { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav aria-label="Navegación principal">
+    <div class="container nav-inner">
+      <a href="#inicio" class="nav-logo" aria-label="Cargo Family inicio">
+        <!-- Cargo bike icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="7"  cy="24" r="5" stroke="#2e7d32" stroke-width="2.2" fill="none"/>
+          <circle cx="25" cy="24" r="5" stroke="#2e7d32" stroke-width="2.2" fill="none"/>
+          <circle cx="16" cy="24" r="4" stroke="#2e7d32" stroke-width="2.2" fill="none"/>
+          <path d="M7 24L12 10h8l5 14" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+          <rect x="10" y="8" width="12" height="8" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+          <path d="M13 8V6h6v2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Cargo Family
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#caracteristicas">Características</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#modelos">Modelos</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto" class="btn btn-primary nav-cta">Cotizar ahora</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio" aria-labelledby="hero-heading">
+    <div class="container hero-inner">
+
+      <div class="hero-content">
+        <span class="hero-eyebrow">🚲 Movilidad familiar sostenible</span>
+        <h1 id="hero-heading">
+          El triciclo que<br><span>tu familia</span><br>necesita
+        </h1>
+        <p class="hero-desc">
+          Transporta a tus hijos, mascotas y compras con total seguridad y comodidad.
+          Ecológico, robusto y diseñado para el uso diario en ciudad y campo.
+        </p>
+        <div class="hero-actions">
+          <a href="#modelos" class="btn btn-primary">Ver modelos</a>
+          <a href="#como-funciona" class="btn btn-outline-white">¿Cómo funciona?</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num" data-target="500" data-suffix="+">0+</div>
+            <div class="hero-stat-label">Familias felices</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-target="150" data-suffix=" kg">0 kg</div>
+            <div class="hero-stat-label">Carga máxima</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-target="5" data-suffix=" años">0 años</div>
+            <div class="hero-stat-label">Garantía</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Inline SVG illustration of a cargo trike -->
+        <div class="hero-bike-wrap">
+          <svg class="hero-bike-svg" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustración de triciclo de carga" role="img">
+            <!-- rear wheels -->
+            <circle cx="60"  cy="185" r="40" stroke="rgba(255,255,255,.7)" stroke-width="7" fill="none"/>
+            <circle cx="60"  cy="185" r="14" stroke="rgba(255,255,255,.5)" stroke-width="4" fill="none"/>
+            <circle cx="260" cy="185" r="40" stroke="rgba(255,255,255,.7)" stroke-width="7" fill="none"/>
+            <circle cx="260" cy="185" r="14" stroke="rgba(255,255,255,.5)" stroke-width="4" fill="none"/>
+            <!-- axle -->
+            <line x1="60" y1="185" x2="260" y2="185" stroke="rgba(255,255,255,.5)" stroke-width="4"/>
+            <!-- frame -->
+            <path d="M160 185 L200 110 L140 95 L100 185" stroke="#ffcc02" stroke-width="6" stroke-linejoin="round" fill="none"/>
+            <path d="M200 110 L220 90" stroke="rgba(255,255,255,.7)" stroke-width="5" stroke-linecap="round"/>
+            <!-- handlebar -->
+            <line x1="210" y1="88" x2="230" y2="88" stroke="rgba(255,255,255,.8)" stroke-width="5" stroke-linecap="round"/>
+            <!-- seat -->
+            <rect x="186" y="100" width="28" height="8" rx="4" fill="rgba(255,255,255,.6)"/>
+            <!-- cargo box -->
+            <rect x="68" y="110" width="120" height="65" rx="8" fill="rgba(255,255,255,.15)" stroke="#ffcc02" stroke-width="3"/>
+            <!-- child in box -->
+            <circle cx="120" cy="118" r="10" fill="#ffcc02"/>
+            <path d="M110 145 Q120 135 130 145" stroke="#ffcc02" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- front fork -->
+            <path d="M160 185 L175 130" stroke="rgba(255,255,255,.6)" stroke-width="5" stroke-linecap="round"/>
+            <!-- spokes rear left -->
+            <line x1="60" y1="145" x2="60" y2="225" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+            <line x1="20"  y1="185" x2="100" y2="185" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+            <!-- spokes rear right -->
+            <line x1="260" y1="145" x2="260" y2="225" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+            <line x1="220" y1="185" x2="300" y2="185" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="floating-badge">🌿 Cero emisiones</div>
+        <div class="floating-badge">⭐ 4.9 / 5.0</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section features" id="caracteristicas" aria-labelledby="features-heading">
+    <div class="container">
+      <span class="badge">Características</span>
+      <h2 class="section-title" id="features-heading">Todo lo que necesitas en un solo triciclo</h2>
+      <p class="section-sub">Diseñado pensando en las familias modernas que buscan movilidad, seguridad y conciencia ambiental.</p>
+
+      <div class="features-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🛡️</div>
+          <h3>Seguridad certificada</h3>
+          <p>Sistema de cinturones de seguridad de 5 puntos, arneses ajustables y estructura de acero de alta resistencia homologada.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⚡</div>
+          <h3>Asistencia eléctrica</h3>
+          <p>Motor eléctrico de 250W con batería de 36V / 10Ah para subir pendientes sin esfuerzo hasta 25 km/h.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🌧️</div>
+          <h3>Capota resistente</h3>
+          <p>Cabina con capota impermeable anti-UV para proteger a tus pequeños del sol y la lluvia en cualquier clima.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📦</div>
+          <h3>Carga amplia</h3>
+          <p>Caja de carga de 120 litros con capacidad de hasta 150 kg. Perfecta para 2 niños, mascotas o mercancías.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🔧</div>
+          <h3>Fácil mantenimiento</h3>
+          <p>Componentes estándar disponibles en cualquier taller. Frenos hidráulicos Shimano y transmisión de 7 velocidades.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">♻️</div>
+          <h3>100% sostenible</h3>
+          <p>Cero emisiones, sin combustible fósil. Contribuye a la reducción de CO₂ y a una ciudad más limpia y silenciosa.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" id="como-funciona" aria-labelledby="how-heading">
+    <div class="container">
+      <span class="badge">Proceso</span>
+      <h2 class="section-title" id="how-heading">Comienza a pedalear en 4 pasos</h2>
+      <p class="section-sub">Desde que eliges tu modelo hasta que sales a rodar con tu familia, te acompañamos en cada paso.</p>
+
+      <div class="steps-grid">
+        <div class="step">
+          <h3>Elige tu modelo</h3>
+          <p>Explora nuestra línea de triciclos: eléctrico, clásico o cargo premium y selecciona el que mejor se adapte a ti.</p>
+        </div>
+        <div class="step">
+          <h3>Cotiza y personaliza</h3>
+          <p>Recibe una cotización sin compromiso y elige color, accesorios y tipo de capota a tu gusto.</p>
+        </div>
+        <div class="step">
+          <h3>Entrega a domicilio</h3>
+          <p>Enviamos tu triciclo armado y revisado directamente a tu puerta en toda la República Mexicana.</p>
+        </div>
+        <div class="step">
+          <h3>¡A rodar!</h3>
+          <p>Disfruta de tus primeros kilómetros con soporte técnico y garantía de 5 años incluida en tu compra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="section products" id="modelos" aria-labelledby="models-heading">
+    <div class="container">
+      <span class="badge">Modelos</span>
+      <h2 class="section-title" id="models-heading">Nuestros triciclos de carga</h2>
+      <p class="section-sub">Cada modelo está pensado para un estilo de vida diferente. ¿Cuál es el tuyo?</p>
+
+      <div class="products-grid">
+
+        <article class="product-card">
+          <div class="product-img" aria-hidden="true">🚲</div>
+          <div class="product-body">
+            <div class="product-tag">Más vendido</div>
+            <h3>Family Classic</h3>
+            <p>El triciclo familiar por excelencia. Ligero, ágil y con caja de madera tratada para 2 niños o 80 kg de carga.</p>
+            <div class="product-footer">
+              <div class="product-price">$18,500 <span>MXN</span></div>
+              <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img" aria-hidden="true">⚡</div>
+          <div class="product-body">
+            <div class="product-tag">Eléctrico</div>
+            <h3>Family E-Cargo</h3>
+            <p>Motor 250W con batería removible. Autonomía de 60 km, ideal para trayectos largos y terrenos con pendiente.</p>
+            <div class="product-footer">
+              <div class="product-price">$32,900 <span>MXN</span></div>
+              <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img" aria-hidden="true">👑</div>
+          <div class="product-body">
+            <div class="product-tag">Premium</div>
+            <h3>Family Pro Max</h3>
+            <p>Cabina cerrada con ventanas, asientos ergonómicos, frenos hidráulicos Shimano y motor 500W de alto torque.</p>
+            <div class="product-footer">
+              <div class="product-price">$48,500 <span>MXN</span></div>
+              <a href="#contacto" class="btn btn-secondary">Cotizar</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonios" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <span class="badge">Testimonios</span>
+      <h2 class="section-title" id="testimonials-heading">Lo que dicen nuestras familias</h2>
+      <p class="section-sub">Más de 500 familias ya eligieron Cargo Family como su medio de transporte diario.</p>
+
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p class="testimonial-text">"Llevamos a nuestros dos hijos al colegio todos los días. Es seguro, cómodo y a ellos les encanta. ¡El mejor regalo que nos hemos dado!"</p>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">👩</div>
+            <div>
+              <div class="author-name">Laura Méndez</div>
+              <div class="author-role">Mamá de 2, CDMX</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p class="testimonial-text">"Uso el E-Cargo para repartir pedidos de mi negocio. En 6 meses recuperé la inversión. Jamás vuelvo al coche para rutas cortas."</p>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">👨</div>
+            <div>
+              <div class="author-name">Carlos Ramírez</div>
+              <div class="author-role">Emprendedor, Guadalajara</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p class="testimonial-text">"La atención postventa es increíble. Me ayudaron a configurar todo y el triciclo llegó perfectamente armado. 100% recomendado."</p>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">👩</div>
+            <div>
+              <div class="author-name">Sofía Torres</div>
+              <div class="author-role">Profesora, Monterrey</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="contacto" aria-labelledby="cta-heading">
+    <div class="container">
+      <h2 id="cta-heading">¿Listo para unirte a la revolución del transporte familiar?</h2>
+      <p>Solicita tu cotización gratis hoy y recibe un descuento especial de lanzamiento. Envío gratis a toda la República.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/521XXXXXXXXXX?text=Hola!%20Quiero%20cotizar%20un%20triciclo%20Cargo%20Family" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          💬 Cotizar por WhatsApp
+        </a>
+        <a href="mailto:ventas@cargofamily.mx" class="btn btn-outline-white">
+          ✉️ Enviar correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <div class="footer-brand">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="7"  cy="24" r="5" stroke="#43a047" stroke-width="2.2" fill="none"/>
+              <circle cx="25" cy="24" r="5" stroke="#43a047" stroke-width="2.2" fill="none"/>
+              <circle cx="16" cy="24" r="4" stroke="#43a047" stroke-width="2.2" fill="none"/>
+              <path d="M7 24L12 10h8l5 14" stroke="#43a047" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+              <rect x="10" y="8" width="12" height="8" rx="2" fill="#2e7d32" stroke="#43a047" stroke-width="2"/>
+            </svg>
+            Cargo Family
+          </div>
+          <p class="footer-desc">
+            Triciclos de carga familiares diseñados para hacer tu vida más fácil, sostenible y divertida. Fabricados en México con amor.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Productos</h3>
+          <ul class="footer-links">
+            <li><a href="#modelos">Family Classic</a></li>
+            <li><a href="#modelos">Family E-Cargo</a></li>
+            <li><a href="#modelos">Family Pro Max</a></li>
+            <li><a href="#contacto">Accesorios</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Empresa</h3>
+          <ul class="footer-links">
+            <li><a href="#caracteristicas">Nosotros</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#como-funciona">Proceso</a></li>
+            <li><a href="#contacto">Distribuidores</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contacto</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:ventas@cargofamily.mx">ventas@cargofamily.mx</a></li>
+            <li><a href="tel:+525512345678">+52 55 1234 5678</a></li>
+            <li><a href="#contacto">WhatsApp</a></li>
+            <li><a href="#contacto">Garantía y soporte</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Cargo Family Triciclo. Todos los derechos reservados.</span>
+        <span>Hecho con 💚 en México</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
