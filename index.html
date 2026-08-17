@@ -12,7 +12,6 @@
         Movilidad urbana eléctrica. Envíos a todo el país y garantía de 3 años.
     </div>
 
-    <!-- Header / Menú Principal estilo Brompton -->
     <header>
         <div class="logo">FAMILY CARGO</div>
         <nav>
@@ -23,11 +22,11 @@
             <a href="#contacto">Contacto</a>
         </nav>
         <div class="cart-icon" onclick="toggleCart()">
-            🛒 <span id="cart-count">0</span>
+            🛒 Carrito (<span id="cart-count">0</span>)
         </div>
     </header>
 
-    <!-- Hero con Video de Fondo en la Raíz -->
+    <!-- Hero con Video -->
     <section class="hero-video-container">
         <video autoplay loop muted playsinline class="hero-video">
             <source src="1000005626.mp4" type="video/mp4">
@@ -35,7 +34,7 @@
         <div class="hero-overlay">
             <div class="hero-content">
                 <h1>Mueve lo que más importa.</h1>
-                <p>Diseñada para la vida real. Asistencia eléctrica, máxima estabilidad y espacio total para transportar a tu familia, compras o mascotas en un solo viaje.</p>
+                <p>Diseñada para la vida real. Asistencia eléctrica, máxima estabilidad y espacio total para transportar a tu familia, compras o mascotas.</p>
                 <div class="hero-buttons">
                     <a href="#modelos" class="btn">Explorar Versiones</a>
                     <a href="https://wa.me/TU_NUMERO_AQUI?text=Hola,%20quiero%20cotizar%20un%20Family%20Cargo" class="btn btn-secondary" target="_blank">Cotizar por WhatsApp</a>
@@ -44,9 +43,11 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 1: Selector de Versiones Interactivo -->
+    <!-- Selector de Versiones estilo Brompton -->
     <section class="container" id="modelos">
-        <h2 class="section-title">Encuentra tu Family Cargo</h2>
+        <h2 class="section-title">Elige tu configuración ideal</h2>
+        <p class="section-subtitle">Diseños versátiles adaptados a tus necesidades de carga urbanas.</p>
+        
         <div class="version-tabs">
             <button class="tab-btn active" onclick="switchVersion('city')">Cargo Urban</button>
             <button class="tab-btn" onclick="switchVersion('family')">Cargo Family Pro</button>
@@ -59,11 +60,11 @@
             </div>
             <div class="version-info">
                 <h3 id="version-title">Family Cargo Urban</h3>
-                <p id="version-desc">Diseño ágil y ligero. Configuración ideal para tráfico urbano y recados diarios.</p>
+                <p id="version-desc">Diseño ágil y ligero. La opción perfecta para agilizar recorridos diarios en la ciudad con caja frontal despejada.</p>
                 <div class="version-specs">
-                    <div><strong id="version-weight">28 kg</strong><br>Peso</div>
-                    <div><strong id="version-range">40 km</strong><br>Autonomía</div>
-                    <div><strong id="version-load">120 kg</strong><br>Carga Máxima</div>
+                    <div><strong id="version-weight">28 kg</strong><br><span>Peso</span></div>
+                    <div><strong id="version-range">40 km</strong><br><span>Autonomía</span></div>
+                    <div><strong id="version-load">120 kg</strong><br><span>Carga Máx</span></div>
                 </div>
                 <div class="price-tag" id="version-price">$2,499 USD</div>
                 <button class="btn" onclick="addToCart('Family Cargo Urban', 2499)">Añadir al Carrito</button>
@@ -71,140 +72,152 @@
         </div>
     </section>
 
-    <!-- SECCIÓN 2: Modos de Uso / Estilo de Vida -->
-    <section class="container" id="usos">
-        <h2 class="section-title">Un triciclo, infinitas posibilidades</h2>
-        <div class="grid-usecases">
+    <!-- Casos de Uso / Estilo de Vida -->
+    <section class="container bg-light" id="usos">
+        <h2 class="section-title">Adaptada a cada momento de tu día</h2>
+        <p class="section-subtitle">Un solo triciclo para reemplazar el coche en la ciudad.</p>
+        
+        <div class="grid-cards">
             
             <div class="card">
                 <div class="card-img-wrapper">
-                    <img src="1000005609.webp" alt="Paseo familiar en triciclo cargo con niño">
+                    <img src="1000005609.webp" alt="Paseo familiar con niños">
                 </div>
                 <h3>Paseos en Familia</h3>
-                <p>Lleva a tus hijos al colegio de forma segura, cómoda y disfrutando del trayecto al aire libre.</p>
+                <p>Lleva a tus hijos al colegio de forma segura y divertida con vistas panorámicas.</p>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper">
-                    <img src="1000005610.webp" alt="Triciclo cargo lleno de compras del supermercado">
+                    <img src="1000005610.webp" alt="Caja con compras del supermercado">
                 </div>
                 <h3>Carga y Compras</h3>
-                <p>Amplia capacidad en la caja frontal para hacer la compra de la semana o llevar paquetes sin esfuerzo.</p>
+                <p>Espacio de almacenamiento amplio para hacer la compra semanal o llevar bultos grandes.</p>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper">
-                    <img src="1000005477.webp" alt="Triciclo con acompañante en el asiento trasero">
+                    <img src="1000005477.webp" alt="Asiento trasero para pasajeros">
                 </div>
-                <h3>Pasajero Extra</h3>
-                <p>Asiento trasero acolchado con agarraderas e ingeniería reforzada para llevar a un acompañante.</p>
+                <h3>Pasajero Adicional</h3>
+                <p>Asiento posterior de alta resistencia con posapiés y sujeción ergonómica.</p>
             </div>
 
             <div class="card">
                 <div class="card-img-wrapper">
-                    <img src="1000005479.webp" alt="Perro viajando seguro en la caja frontal del triciclo">
+                    <img src="1000005479.webp" alt="Mascota viajando en la caja">
                 </div>
                 <h3>Apto para Mascotas</h3>
-                <p>Diseño frontal abierto y estable para viajar cara a cara con tu mascota en cualquier trayecto.</p>
+                <p>Transporta a tu perro de forma estable y cómoda frente a ti durante todo el trayecto.</p>
             </div>
 
         </div>
     </section>
 
-    <!-- SECCIÓN 3: Tienda de Accesorios -->
-    <section class="container bg-light" id="accesorios">
-        <h2 class="section-title">Accesorios & Complementos</h2>
-        <div class="grid-shop">
+    <!-- Accesorios y Componentes -->
+    <section class="container" id="accesorios">
+        <h2 class="section-title">Accesorios & Personalización</h2>
+        <p class="section-subtitle">Mejora el rendimiento y el confort con componentes de alta gama.</p>
+
+        <div class="grid-cards">
             
-            <div class="shop-card">
-                <img src="1000005477.webp" alt="Asiento Trasero Pasajero">
-                <h3>Asiento Trasero Acolchado</h3>
-                <p>Para llevar a un acompañante adulto o niño mayor con posapiés.</p>
-                <div class="price">$120 USD</div>
-                <button class="btn-sm" onclick="addToCart('Asiento Trasero Acolchado', 120)">Añadir al Carrito</button>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="1000005478.webp" alt="Detalle rueda y amortiguación naranja">
+                </div>
+                <h3>Suspensión Deportiva Naranja</h3>
+                <p>Absorbe impactos en adoquines y baches para un manejo suave.</p>
+                <div class="price">$180 USD</div>
+                <button class="btn-sm" onclick="addToCart('Suspensión Deportiva', 180)">Añadir al Carrito</button>
             </div>
 
-            <div class="shop-card">
-                <img src="1000005611.webp" alt="Caja Frontal Niños">
-                <h3>Set de Cinturones de Seguridad (2x)</h3>
-                <p>Cinturones ajustables de 3 puntos para la caja frontal.</p>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="1000005611.webp" alt="Asiento delantero y cinturones">
+                </div>
+                <h3>Set de Cinturones de Seguridad</h3>
+                <p>Anclaje de 3 puntos regulable para la caja frontal de niños.</p>
                 <div class="price">$65 USD</div>
                 <button class="btn-sm" onclick="addToCart('Cinturones de Seguridad', 65)">Añadir al Carrito</button>
             </div>
 
-            <div class="shop-card">
-                <img src="1000005478.webp" alt="Amortiguación Trasera Naranja">
-                <h3>Suspensión Trasera Deportiva</h3>
-                <p>Absorbe irregularidades en adoquinado o pavimento irregular.</p>
-                <div class="price">$180 USD</div>
-                <button class="btn-sm" onclick="addToCart('Suspensión Trasera', 180)">Añadir al Carrito</button>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="1000005480.webp" alt="Llantas Fat Tire y frenos">
+                </div>
+                <h3>Llantas Fat Tire Antipinchazos</h3>
+                <p>Agarre superior y máxima tracción en asfalto mojado o tierra.</p>
+                <div class="price">$140 USD</div>
+                <button class="btn-sm" onclick="addToCart('Llantas Fat Tire', 140)">Añadir al Carrito</button>
             </div>
 
-            <div class="shop-card">
-                <img src="1000005480.webp" alt="Capota para Lluvia">
-                <h3>Capota Impermeable para Caja</h3>
-                <p>Protege a tus hijos o compras de la lluvia y el viento.</p>
-                <div class="price">$140 USD</div>
-                <button class="btn-sm" onclick="addToCart('Capota Impermeable', 140)">Añadir al Carrito</button>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="1000005481.webp" alt="Chasis reforzado">
+                </div>
+                <h3>Kit de Carga Extendida Cargo Max</h3>
+                <p>Refuerzos para estructura trasera con soporte de alta capacidad.</p>
+                <div class="price">$220 USD</div>
+                <button class="btn-sm" onclick="addToCart('Kit Carga Extendida', 220)">Añadir al Carrito</button>
             </div>
 
         </div>
     </section>
 
-    <!-- SECCIÓN 4: Especificaciones Técnicas -->
+    <!-- Especificaciones Técnicas -->
     <section class="specs" id="especificaciones">
-        <div class="container">
-            <h2 class="section-title" style="color: #fff;">Ingeniería para la Ciudad</h2>
+        <div class="container" style="padding:0;">
+            <h2 class="section-title" style="color: #fff;">Ingeniería sin Concesiones</h2>
             <div class="specs-grid">
                 <div class="spec-item">
                     <h4>150 kg</h4>
-                    <p>Capacidad de Carga Útil</p>
+                    <p>Capacidad de Carga</p>
                 </div>
                 <div class="spec-item">
-                    <h4>40-60 km</h4>
-                    <p>Autonomía por Carga</p>
+                    <h4>60 km</h4>
+                    <p>Autonomía Máxima</p>
                 </div>
                 <div class="spec-item">
                     <h4>Fat Tire</h4>
-                    <p>Llantas Anchas + 3 Ruedas</p>
+                    <p>Ruedas de Alta Estabilidad</p>
                 </div>
                 <div class="spec-item">
                     <h4>Hidráulicos</h4>
-                    <p>Frenos de Disco de Alta Potencia</p>
+                    <p>Frenos de Disco Dobles</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECCIÓN 5: Formulario de Contacto -->
+    <!-- Formulario -->
     <section class="container contact-section" id="contacto">
-        <h2 class="section-title">Solicita una Prueba de Manejo o Cotización</h2>
+        <h2 class="section-title">¿Tienes preguntas o quieres agendar una prueba?</h2>
+        <p class="section-subtitle">Déjanos tus datos y un especialista te contactará.</p>
         <form action="https://formspree.io/f/TU_FORMSPREE_ID" method="POST" class="contact-form">
-            <input type="text" name="name" placeholder="Tu nombre" required>
-            <input type="email" name="email" placeholder="Tu correo electrónico" required>
-            <input type="tel" name="phone" placeholder="Tu teléfono (WhatsApp)" required>
-            <textarea name="message" rows="4" placeholder="¿En qué ciudad te encuentras o qué dudas tienes?" required></textarea>
-            <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Enviar Solicitud</button>
+            <input type="text" name="name" placeholder="Tu nombre completo" required>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="tel" name="phone" placeholder="Teléfono / WhatsApp" required>
+            <textarea name="message" rows="4" placeholder="¿En qué ciudad estás o qué información necesitas?" required></textarea>
+            <button type="submit" class="btn">Enviar Consulta</button>
         </form>
     </section>
 
-    <!-- Panel Lateral del Carrito (Slide-out Cart) -->
+    <!-- Carrito Lateral -->
     <div id="cart-drawer" class="cart-drawer">
         <div class="cart-header">
-            <h3>Tu Carrito</h3>
+            <h3>Tu Pedido</h3>
             <span class="close-cart" onclick="toggleCart()">&times;</span>
         </div>
-        <div class="cart-items" id="cart-items">
-            <!-- Se llena dinámicamente con JS -->
-        </div>
+        <div class="cart-items" id="cart-items"></div>
         <div class="cart-footer">
             <h4>Total: $<span id="cart-total">0</span> USD</h4>
-            <button class="btn" style="width:100%" onclick="checkoutStripe()">Finalizar Compra</button>
+            <br>
+            <button class="btn" style="width:100%" onclick="checkoutStripe()">Finalizar Compra por WhatsApp</button>
         </div>
     </div>
 
     <footer>
-        <p>&copy; 2026 Family Cargo. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Family Cargo. Movilidad Urbana Sustentable.</p>
     </footer>
 
     <script src="script.js"></script>
