@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Cargo | Movilidad Urbana & E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">FAMILY CARGO</div>
+        <nav>
+            <a href="#modelos">Modelos</a>
+            <a href="#configurador">Configurador</a>
+            <a href="#accesorios">Accesorios</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Soporte</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero-video-container">
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="assets/1000005626.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Mueve lo que más importa.</h1>
+                <p>Diseñada para la vida real. Asistencia eléctrica, máxima estabilidad y espacio total para transportar a tu familia, compras o mascotas.</p>
+                <a href="#modelos" class="btn">Explorar Versiones</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="modelos">
+        <h2 class="section-title">Encuentra tu Family Cargo</h2>
+        <div class="version-tabs">
+            <button class="tab-btn active" onclick="switchVersion('city')">Cargo Urban</button>
+            <button class="tab-btn" onclick="switchVersion('family')">Cargo Family Pro</button>
+            <button class="tab-btn" onclick="switchVersion('heavy')">Cargo Max Heavy</button>
+        </div>
+
+        <div class="version-display" id="version-card">
+            <div class="version-img">
+                <img id="version-image" src="assets/1000005482.webp" alt="Family Cargo Urban">
+            </div>
+            <div class="version-info">
+                <h3 id="version-title">Family Cargo Urban</h3>
+                <p id="version-desc">Diseño ágil y compacto para el día a día. Ideal para desplazamientos por ciudad y recados rápidos.</p>
+                <div class="version-specs">
+                    <div><strong id="version-weight">28 kg</strong><br>Peso</div>
+                    <div><strong id="version-range">40 km</strong><br>Autonomía</div>
+                    <div><strong id="version-load">120 kg</strong><br>Carga Máxima</div>
+                </div>
+                <div class="price-tag" id="version-price">$2,499 USD</div>
+                <button class="btn" onclick="addToCart('Family Cargo Urban', 2499)">Añadir al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container bg-light" id="accesorios">
+        <h2 class="section-title">Accesorios & Complementos</h2>
+        <div class="grid-shop">
+            
+            <div class="shop-card">
+                <img src="assets/1000005477.webp" alt="Asiento Trasero Pasajero">
+                <h3>Asiento Trasero Acolchado</h3>
+                <p>Para llevar a un acompañante adulto o niño mayor con posapiés.</p>
+                <div class="price">$120 USD</div>
+                <button class="btn-sm" onclick="addToCart('Asiento Trasero Acolchado', 120)">Comprar</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="assets/1000005611.webp" alt="Caja Frontal Niños">
+                <h3>Set de Cinturones de Seguridad (2x)</h3>
+                <p>Cinturones ajustables de 3 puntos para la caja frontal.</p>
+                <div class="price">$65 USD</div>
+                <button class="btn-sm" onclick="addToCart('Cinturones de Seguridad', 65)">Comprar</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="assets/1000005478.webp" alt="Amortiguación Trasera Naranja">
+                <h3>Suspensión Trasera Deportiva</h3>
+                <p> Absorbe irregularidades en adoquinado o pavimento irregular.</p>
+                <div class="price">$180 USD</div>
+                <button class="btn-sm" onclick="addToCart('Suspensión Trasera', 180)">Comprar</button>
+            </div>
+
+            <div class="shop-card">
+                <img src="assets/1000005610.webp" alt="Capota para Lluvia">
+                <h3>Capota Impermeable para Caja</h3>
+                <p>Protege a tus hijos o compras de la lluvia y el viento.</p>
+                <div class="price">$140 USD</div>
+                <button class="btn-sm" onclick="addToCart('Capota Impermeable', 140)">Comprar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            </div>
+        <div class="cart-footer">
+            <h4>Total: $<span id="cart-total">0</span> USD</h4>
+            <button class="btn" style="width:100%" onclick="checkoutStripe()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
